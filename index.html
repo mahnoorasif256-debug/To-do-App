@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do app</title>
+
+<!-- fontawesome cdn -->
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+
+
+<div class="card">
+    <div class="center">
+<h1>TO DO LIST  🌸</h1>
+    <div class="stats-circle">
+    <svg width="70" height="70" viewBox="0 0 70 70">
+        <circle cx="35" cy="35" r="30" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="5" />
+        
+        <circle id="progress-circle" cx="35" cy="35" r="30" fill="none" stroke="#ff007f" 
+                stroke-width="5" stroke-linecap="round"
+                stroke-dasharray="188.4" stroke-dashoffset="188.4" />
+    </svg>
+    <span id="numbers">0/0</span>
+</div>
+
+    </div>
+
+
+<div class="box">
+    <input id="input" type="text" placeholder="Enter a task.">
+    <button class="btn1" onclick="addTask()"><i class="fa-solid fa-plus"></i></button>
+    <button class="btn2" onclick="deleteAll()"><i class="fa-solid fa-trash-can"></i></button>
+  </div>
+
+  <ul id="ul">
+
+  </ul> 
+
+
+</div>
+
+
+<div class="side-text">
+        <h1><b  style="color: #ed68a6;">TO-DO</b> List <br> BY<br> <b style="color: #ed68a6;">MAHNOOR</b> <br>ASIF</h1>
+</div>
+
+
+
+
+
+    <script src="./index.js"></script>
+</body>
+</html>
